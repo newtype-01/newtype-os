@@ -60,17 +60,17 @@ The products share the same newtype agent-team lineage, but they are no longer p
 
 ### newtype Workstation
 
-A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a separate floating newtype OS terminal.
+A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a dockable newtype OS terminal.
 
-[**Download newtype Workstation 0.3.23 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.24 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.23 (Build 31) bundles newtype CLI 0.0.90. It improves long-document editing, save recovery, file browsing, and preview reuse, while preserving editor recovery after window zoom, restore, and full-screen transitions. Workstation uses the stable session database and preserves explicit path overrides. Some performance targets remain under validation.
+Version 0.3.24 (Build 32) bundles newtype CLI 0.0.92. Review external edits line by line and undo them in one step. The AI terminal can stay beside the editor while you write. Quick Open closes when focus returns to the editor, outline links scroll smoothly, and the writing goal ring follows the system appearance.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `41979ad330d6f95ae634e53091944f612696ef3be3c3d6fb92a28023868f259c`
+SHA-256: `20532721789a534eea65b64adbdd9200b94e63f75f29cf72d00f244bbfaee4a9`
 
 Open the DMG and drag `newtype Workstation` into Applications. Automatic updates are not enabled for this build.
 
