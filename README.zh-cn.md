@@ -62,15 +62,15 @@ newtype OS 是一套**专为内容生产打造的 8 Agent 多层编排系统**�
 
 原生Mac内容创作工作台，提供三栏写作界面、Markdown编辑与预览，以及独立浮窗中的newtype OS终端。
 
-[**下载newtype Workstation 0.3.27（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation 0.3.28（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 系统要求：Apple Silicon（M1 或更新芯片），macOS 11.5 或更高版本。
 
-0.3.27（Build35）内置newtype CLI0.0.93。在项目文件夹的文档列表中拖动即可保存顺序，置顶文档始终在前。选择按日期或文件名排序，即可恢复默认顺序。
+0.3.28（Build36）内置newtype CLI0.0.93。选中文字后可按⌘J或右键打开写作浮窗。终端会在后台预热，冷启动或重启时发送的引用和写作指令按顺序进入输入框。
 
 > 这是经过临时签名、尚未通过 Apple 公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本 GitHub 仓库下载，并核对 Release 中发布的 SHA-256。
 
-SHA-256：`89c008192be2f80d29efd6c519c3210e0aaf14219089fcca25441972f803ebd6`
+SHA-256：`54c876bc388bb29721ffbe4e9e8c8d1288721e3c2790325bf260a33db41ec42e`
 
 打开 DMG，将 `newtype Workstation` 拖入“应用程序”文件夹即可。本版本暂不启用自动更新。
 
