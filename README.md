@@ -62,15 +62,15 @@ The products share the same newtype agent-team lineage, but they are no longer p
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.29 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.30 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.29 (Build 37) bundles newtype CLI 0.0.93. The editor and preview share a font. Blank lines use tighter spacing and a centered blue caret. New documents can take their name from the first paragraph. Press ⌥⌘O to jump to a heading or pin the outline beside the text.
+Version 0.3.30 (Build 38) bundles newtype CLI 0.0.93. Uncommitted Pinyin now uses the surrounding text size and color. Context menus follow the selection, and Command-Delete in the editor deletes to the start of the line. Markdown headings accept an optional space after the hash marks. New documents follow their opening paragraph until renamed manually.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `a3c87746bd4b2f5096da7440fde275c4ca08364bb9abcbaee25c1742bc839668`
+SHA-256: `e11429665e737e8ff8bb633b16053812f421c7480d7435d46500357dd47ea1c2`
 
 Open the DMG and drag `newtype Workstation` into Applications. Automatic updates are not enabled for this build.
 
