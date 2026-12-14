@@ -117,6 +117,8 @@ nt wiki search "知识库" --json
 nt init --project . --agent codex --dry-run
 ```
 
+如果提示未检测到Codex，请确认项目已有`.agents/`或`.codex/`目录。也可以用`nt init --global --agent codex --dry-run`预览全局安装。
+
 Skill说明了如何核对来源、跟踪任务、检查失败和请求写入授权。已有自定义文件默认跳过。核对差异后，才考虑用`--force`备份并替换。安装后重启对应工具。
 
 ## 维护与贡献

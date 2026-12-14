@@ -117,6 +117,8 @@ nt wiki search "research" --json
 nt init --project . --agent codex --dry-run
 ```
 
+If Codex is not detected, check for an existing `.agents/` or `.codex/` directory in your project. For a user-wide installation, preview `nt init --global --agent codex --dry-run`.
+
 The Skill explains source verification, task tracking, errors and approvals for writes. Customized files are skipped by default. Review differences before using `--force` to back up and replace them. Restart the host tool after installation.
 
 ## Maintenance and contributions
