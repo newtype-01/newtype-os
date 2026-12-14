@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-With standalone newtype CLI 0.1.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.31 and newtype CLI 0.1.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 ## Choose your version
 
@@ -46,7 +46,7 @@ With standalone newtype CLI 0.1.0, Chief handles small requests directly and bre
 | **newtype CLI** | Cross-platform and terminal-first users | Active development | No |
 | **OpenCode plugin** | Existing OpenCode users | Maintenance mode | Yes |
 
-The editions ship independently. The task, Wiki and AI integration examples below apply to standalone CLI 0.1.0.
+The task and Wiki examples below work in both the Workstation terminal and the standalone CLI. Install the standalone CLI to use the `nt` command from a system shell or another AI tool.
 
 ## Install
 
@@ -54,17 +54,17 @@ The editions ship independently. The task, Wiki and AI integration examples belo
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.30 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.31 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.30 (Build 38) bundles newtype CLI 0.0.93. Uncommitted Pinyin now uses the surrounding text size and color. Context menus follow the selection, and Command-Delete in the editor deletes to the start of the line. Markdown headings accept an optional space after the hash marks. New documents follow their opening paragraph until renamed manually.
+Version 0.3.31 (Build 39) includes newtype CLI 0.1.0. Chief coordinates work by task. Open a Wiki result to read the surrounding lines or jump to the original source. Use `/runs` to check progress and `/doc history` to review edits.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `e11429665e737e8ff8bb633b16053812f421c7480d7435d46500357dd47ea1c2`
+SHA-256: `7e32b1f62a8ffbf887756748f833f4abb955e19c66f42d509edffc4d0b1b9a9a`
 
-Open the DMG and drag `newtype Workstation` into Applications. Automatic updates are not enabled for this build.
+Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. This preview updates manually. The built-in terminal needs no separate CLI installation.
 
 [View Workstation release history](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
 

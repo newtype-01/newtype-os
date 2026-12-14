@@ -36,7 +36,7 @@
 
 newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-独立版newtype CLI0.1.0默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
+在Workstation 0.3.31和newtype CLI 0.1.0中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 ## 选择适合你的版本
 
@@ -46,7 +46,7 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 | **newtype CLI** | 跨平台和终端优先的用户 | 积极开发 | 否 |
 | **OpenCode插件** | 已经在使用OpenCode的用户 | 维护模式 | 是 |
 
-三个版本独立发布。下文的任务调度、Wiki和AI调用示例适用于独立版CLI0.1.0。
+下文的任务和Wiki命令可在Workstation内置终端和独立CLI中使用。如需在系统终端或其他AI工具中调用`nt`，请安装独立CLI。
 
 ## 安装
 
@@ -54,17 +54,17 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 
 原生Mac内容创作工作台，提供三栏写作界面、Markdown编辑与预览，以及独立浮窗中的newtype OS终端。
 
-[**下载newtype Workstation 0.3.30（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation 0.3.31（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 需要Apple Silicon（M1或更新芯片）和macOS 11.5或更高版本。
 
-0.3.30（Build38）内置newtype CLI0.0.93。中文输入法未上屏的拼音会沿用光标处的字号与颜色。右键菜单随选区和文档状态切换，正文中按⌘⌫可删除至行首。Markdown标题兼容不加空格的写法，新建文档的文件名持续跟随首段，手动改名后锁定。
+0.3.31（Build39）内置newtype CLI 0.1.0。Chief按任务分工。Wiki搜索结果支持查看上下文与定位原文。用`/runs`查看任务进度，`/doc history`查看文档修改记录。
 
 > 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
-SHA-256：`e11429665e737e8ff8bb633b16053812f421c7480d7435d46500357dd47ea1c2`
+SHA-256：`7e32b1f62a8ffbf887756748f833f4abb955e19c66f42d509edffc4d0b1b9a9a`
 
-打开DMG，将 `newtype Workstation` 拖入“应用程序”文件夹即可。本版本暂不启用自动更新。
+保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版需手动更新，使用内置终端无需另装CLI。
 
 [查看Workstation历史版本](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
 
