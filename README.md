@@ -4,7 +4,7 @@
 
 # newtype OS
 
-**An AI content team for research, writing, editing, and knowledge work.**
+**Research, write, edit and verify claims against your own files.**
 
 Created by [huangyihe](https://x.com/huangyihe).
 
@@ -34,17 +34,9 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 ## What is newtype OS?
 
-newtype OS is an **8-agent, multi-layer orchestration system built for content production**. Think of it as a content team that can research, verify, retrieve, extract, write, and edit alongside you.
+newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-```text
-You ↔ Chief (Editor-in-Chief)
-          ↓
-      Deputy (Deputy Editor)
-          ↓
-      Researcher · Fact-Checker · Archivist · Extractor · Writer · Editor
-```
-
-You work with Chief. Chief clarifies the goal and coordinates the specialists required for the task.
+With standalone newtype CLI 0.1.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 ## Choose your version
 
@@ -54,7 +46,7 @@ You work with Chief. Chief clarifies the goal and coordinates the specialists re
 | **newtype CLI** | Cross-platform and terminal-first users | Active development | No |
 | **OpenCode plugin** | Existing OpenCode users | Maintenance mode | Yes |
 
-The products share the same newtype agent-team lineage, but they are no longer presented as permanently feature-identical. New product development is focused on newtype Workstation and newtype CLI. The OpenCode plugin remains available for existing users and receives necessary compatibility, security, and critical fixes.
+The editions ship independently. The task, Wiki and AI integration examples below apply to standalone CLI 0.1.0.
 
 ## Install
 
@@ -78,22 +70,15 @@ Open the DMG and drag `newtype Workstation` into Applications. Automatic updates
 
 ### newtype CLI
 
-A self-contained, cross-platform terminal application with the full newtype agent team.
+Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
 
 ```bash
-npm install -g @newtype-os/cli
+npm install -g @newtype-os/cli@0.1.0
+nt --version
 nt
 ```
 
-The CLI uses `~/.config/newtype/` for global configuration and `.newtype/` for project data. It does not modify your OpenCode configuration.
-
-To teach supported AI coding tools how to invoke newtype commands:
-
-```bash
-nt init
-```
-
-Supported tools include Claude Code, Cursor, Copilot, Windsurf, Cline, Roo Code, Zed, Goose, and Amazon Q.
+Global configuration lives in `~/.config/newtype/` and project data in `.newtype/`. Installing the standalone CLI leaves the copy bundled with Workstation unchanged.
 
 ### OpenCode plugin
 
@@ -116,35 +101,23 @@ The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
 
 See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
 
-## The agent team
+## Try CLI 0.1.0
 
-| Agent | Role | Responsibility |
-| --- | --- | --- |
-| **Chief** | Editor-in-Chief | Thought partner and primary task coordinator |
-| **Deputy** | Deputy Editor | Dispatches execution to the specialist team |
-| **Researcher** | Researcher | External research and trend discovery |
-| **Fact-Checker** | Verifier | Claim verification and source assessment |
-| **Archivist** | Archivist | Internal knowledge retrieval and correlation |
-| **Extractor** | Extractor | Extracts content from documents, images, and web pages |
-| **Writer** | Writer | Produces structured drafts from goals and materials |
-| **Editor** | Editor | Improves logic, clarity, tone, and consistency |
+1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
+2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
+3. **Define the deliverable.** Ask Chief to find two quotes, explain the disagreement and wait before drafting. Inspect progress with `/runs`, pause with `/pause` and review controlled edits with `/doc history`. The `/agents` switcher appears only for multiple visible primary agents. Per-agent model setup is optional.
 
-## Core capabilities
+## Use newtype OS from another AI tool
 
-- Multi-agent research, writing, fact-checking, and editing
-- Specialized content-production skills and quality gates
-- Automatic session summaries and long-term memory
-- Project knowledge-base initialization and retrieval
-- Configurable models for individual agents
-- Command-line workflows for both humans and agents
-- Optional MCP integrations
+Run these in the project directory. The first two commands return local data as JSON. The last previews the bundled Skill installation for Codex. Remove `--dry-run` to install it, or use `--agent claude-code` for Claude Code.
 
-Detailed CLI, orchestration, and skill documentation:
+```bash
+nt commands --json
+nt wiki search "research" --json
+nt init --project . --agent codex --dry-run
+```
 
-- [CLI guide](./docs/cli-guide.md)
-- [Orchestration guide](./docs/orchestration-guide.md)
-- [Category and skill guide](./docs/category-skill-guide.md)
-- [OpenCode plugin guide](./docs/plugin-guide.md)
+The Skill explains source verification, task tracking, errors and approvals for writes. Customized files are skipped by default. Review differences before using `--force` to back up and replace them. Restart the host tool after installation.
 
 ## Maintenance and contributions
 

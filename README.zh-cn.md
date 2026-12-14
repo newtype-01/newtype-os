@@ -4,57 +4,49 @@
 
 # newtype OS
 
-**一个用于调研、写作、编辑与知识工作的 AI 内容团队。**
+**用自己的资料调研、写作、编辑和核查。**
 
 由 [huangyihe（黄益贺）](https://x.com/huangyihe) 创作。
 
 <p>
-  <a href="https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg"><strong>下载 newtype Workstation</strong></a>
+  <a href="https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg"><strong>下载newtype Workstation</strong></a>
   ·
-  <a href="#newtype-cli"><strong>安装 newtype CLI</strong></a>
+  <a href="#newtype-cli"><strong>安装newtype CLI</strong></a>
   ·
-  <a href="#opencode-插件"><strong>使用开源插件版</strong></a>
+  <a href="#opencode插件"><strong>使用开源插件版</strong></a>
 </p>
 
 <p>
-  <a href="https://www.npmjs.com/package/@newtype-os/cli"><img src="https://img.shields.io/npm/v/@newtype-os/cli?label=%40newtype-os%2Fcli" alt="@newtype-os/cli 版本" /></a>
-  <a href="https://www.npmjs.com/package/@newtype-os/plugin"><img src="https://img.shields.io/npm/v/@newtype-os/plugin?label=%40newtype-os%2Fplugin" alt="@newtype-os/plugin 版本" /></a>
+  <a href="https://www.npmjs.com/package/@newtype-os/cli"><img src="https://img.shields.io/npm/v/@newtype-os/cli?label=%40newtype-os%2Fcli" alt="@newtype-os/cli版本" /></a>
+  <a href="https://www.npmjs.com/package/@newtype-os/plugin"><img src="https://img.shields.io/npm/v/@newtype-os/plugin?label=%40newtype-os%2Fplugin" alt="@newtype-os/plugin版本" /></a>
   <img src="https://img.shields.io/badge/plugin-maintenance%20mode-6b7280" alt="插件维护模式" />
 </p>
 
-[![newtype Workstation——AI 内容团队](./assets/social-preview.png)](https://os.newtype.pro/)
+[![newtype Workstation——AI内容团队](./assets/social-preview.png)](https://os.newtype.pro/)
 
 > **应该选择哪个版本？**
 >
-> - **Apple Silicon Mac 用户：**推荐使用完整的原生工作台 **newtype Workstation**。
-> - **Windows、Linux、Intel Mac 或终端工作流：**使用 **newtype CLI**。
-> - **已经在使用 OpenCode：**可以选择开源兼容版本 **`@newtype-os/plugin`**。
+> - **Apple Silicon Mac用户：**推荐使用完整的原生工作台 **newtype Workstation**。
+> - **Windows、Linux、Intel Mac或终端工作流：**使用 **newtype CLI**。
+> - **已经在使用OpenCode：**可以选择开源兼容版本 **`@newtype-os/plugin`**。
 
-> **仓库范围：**本仓库包含开源的 `@newtype-os/plugin` 插件代码，同时托管 newtype Workstation 官方安装包。本仓库不包含 newtype Workstation 和整合版 CLI 的源代码。
+> **仓库范围：**本仓库包含开源的 `@newtype-os/plugin` 插件代码，同时托管newtype Workstation官方安装包。本仓库不包含newtype Workstation和整合版CLI的源代码。
 
-## newtype OS 是什么？
+## newtype OS是什么？
 
-newtype OS 是一套**专为内容生产打造的 8 Agent 多层编排系统**。你可以把它理解为一个与你协作的内容团队，能够完成调研、核查、检索、提取、撰写和编辑。
+newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-```text
-你 ↔ Chief（主编）
-         ↓
-     Deputy（副主编）
-         ↓
-     Researcher · Fact-Checker · Archivist · Extractor · Writer · Editor
-```
-
-你只需要与 Chief 协作。Chief 负责理解目标，并协调完成任务所需的专家。
+独立版newtype CLI0.1.0默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 ## 选择适合你的版本
 
 | 产品 | 适合谁 | 开发状态 | 本仓库是否包含源码 |
 | --- | --- | --- | --- |
-| **newtype Workstation** | 希望使用原生内容工作台的 Apple Silicon Mac 用户 | 积极开发 | 否 |
+| **newtype Workstation** | 希望使用原生内容工作台的Apple Silicon Mac用户 | 积极开发 | 否 |
 | **newtype CLI** | 跨平台和终端优先的用户 | 积极开发 | 否 |
-| **OpenCode 插件** | 已经在使用 OpenCode 的用户 | 维护模式 | 是 |
+| **OpenCode插件** | 已经在使用OpenCode的用户 | 维护模式 | 是 |
 
-三个产品来自同一套 newtype Agent 团队体系，但不再承诺永久保持功能完全一致。当前产品开发重点已经转向 newtype Workstation 和 newtype CLI。OpenCode 插件继续面向现有用户开放，并处理必要的兼容性、安全性和关键问题。
+三个版本独立发布。下文的任务调度、Wiki和AI调用示例适用于独立版CLI0.1.0。
 
 ## 安装
 
@@ -64,38 +56,31 @@ newtype OS 是一套**专为内容生产打造的 8 Agent 多层编排系统**�
 
 [**下载newtype Workstation 0.3.30（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
-系统要求：Apple Silicon（M1 或更新芯片），macOS 11.5 或更高版本。
+需要Apple Silicon（M1或更新芯片）和macOS 11.5或更高版本。
 
 0.3.30（Build38）内置newtype CLI0.0.93。中文输入法未上屏的拼音会沿用光标处的字号与颜色。右键菜单随选区和文档状态切换，正文中按⌘⌫可删除至行首。Markdown标题兼容不加空格的写法，新建文档的文件名持续跟随首段，手动改名后锁定。
 
-> 这是经过临时签名、尚未通过 Apple 公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本 GitHub 仓库下载，并核对 Release 中发布的 SHA-256。
+> 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
 SHA-256：`e11429665e737e8ff8bb633b16053812f421c7480d7435d46500357dd47ea1c2`
 
-打开 DMG，将 `newtype Workstation` 拖入“应用程序”文件夹即可。本版本暂不启用自动更新。
+打开DMG，将 `newtype Workstation` 拖入“应用程序”文件夹即可。本版本暂不启用自动更新。
 
-[查看 Workstation 历史版本](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
+[查看Workstation历史版本](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
 
 ### newtype CLI
 
-自包含、跨平台的终端应用，内置完整的 newtype Agent 团队。
+在终端里安装或升级独立版，进入你的项目目录后运行`nt`或`newtype`。
 
 ```bash
-npm install -g @newtype-os/cli
+npm install -g @newtype-os/cli@0.1.0
+nt --version
 nt
 ```
 
-CLI 使用 `~/.config/newtype/` 保存全局配置，使用 `.newtype/` 保存项目数据，不会修改 OpenCode 配置。
+配置保存在`~/.config/newtype/`，项目数据保存在`.newtype/`。安装独立CLI不会替换Workstation内置的CLI。
 
-如果希望让本地 AI 编程工具学会调用 newtype 命令：
-
-```bash
-nt init
-```
-
-支持的工具包括 Claude Code、Cursor、Copilot、Windsurf、Cline、Roo Code、Zed、Goose 和 Amazon Q。
-
-### OpenCode 插件
+### OpenCode插件
 
 如果你已经在使用 [OpenCode](https://github.com/anomalyco/opencode)：
 
@@ -112,57 +97,45 @@ bun add @newtype-os/plugin
 }
 ```
 
-插件使用 OpenCode 的 `~/.config/opencode/` 和 `.opencode/` 命名空间。
+插件使用OpenCode的 `~/.config/opencode/` 和 `.opencode/` 命名空间。
 
 配置与开发说明请查看[插件指南](./docs/plugin-guide.md)。提交大型插件功能之前，请先阅读[维护政策](./MAINTENANCE.md)。
 
-## Agent 团队
+## 第一次使用CLI0.1.0
 
-| Agent | 角色 | 职责 |
-| --- | --- | --- |
-| **Chief** | 主编 | 思考伙伴与主要任务协调者 |
-| **Deputy** | 副主编 | 将任务调度给下游专家 |
-| **Researcher** | 研究员 | 外部调研与趋势发现 |
-| **Fact-Checker** | 核查员 | 事实核查与来源评估 |
-| **Archivist** | 档案员 | 内部知识检索与关联 |
-| **Extractor** | 提取专家 | 从文档、图片和网页中提取内容 |
-| **Writer** | 写作者 | 根据目标和素材生成结构化初稿 |
-| **Editor** | 编辑 | 改善逻辑、清晰度、语气和一致性 |
+1. **先查原文。**已有Wiki时，试试`/wiki search 知识库`。从结果进入详情，查看前后各5行，再打开全文。按Ctrl+G回到引用行，按Esc逐级返回。新项目从`/wiki setup`开始。
+2. **再决定是否迁移。**首次检测到旧版双导航时，可以查看升级方案、暂时保留现状或了解新版。之后可用`/wiki migrate`重新预览。确认后才会写入。用`/wiki history`查看变更批次。
+3. **说清楚交付要求。**可以直接告诉Chief“先找两段原文，标出分歧，等我确认再起草”。用`/runs`查看进度，`/pause`暂停，`/doc history`查看受控编辑记录。只有多个可见主Agent时才显示`/agents`，无需逐个配置模型。
 
-## 核心能力
+## 让其他AI调用newtype OS
 
-- 多 Agent 调研、写作、事实核查和编辑
-- 面向内容生产的专业 Skills 与质量门
-- 自动会话摘要和长期记忆
-- 项目知识库初始化与检索
-- 为不同 Agent 分别配置模型
-- 同时面向人类和 Agent 的命令行工作流
-- 可选的 MCP 集成
+在项目目录执行以下命令。前两条返回机器可读的本地结果。最后一条预览给Codex安装配套Skill的位置。确认后去掉`--dry-run`即可安装。Claude Code使用`--agent claude-code`。
 
-详细文档：
+```bash
+nt commands --json
+nt wiki search "知识库" --json
+nt init --project . --agent codex --dry-run
+```
 
-- [CLI 指南](./docs/cli-guide.md)
-- [编排系统指南](./docs/orchestration-guide.md)
-- [内容类型与 Skill 指南](./docs/category-skill-guide.md)
-- [OpenCode 插件指南](./docs/plugin-guide.md)
+Skill说明了如何核对来源、跟踪任务、检查失败和请求写入授权。已有自定义文件默认跳过。核对差异后，才考虑用`--force`备份并替换。安装后重启对应工具。
 
 ## 维护与贡献
 
-`@newtype-os/plugin` 已进入**维护模式**。我们欢迎范围明确的兼容性、安全性、文档和关键问题修复。新的产品开发主要集中在 newtype Workstation 和 newtype CLI。
+`@newtype-os/plugin` 已进入**维护模式**。我们欢迎范围明确的兼容性、安全性、文档和关键问题修复。新的产品开发主要集中在newtype Workstation和newtype CLI。
 
-提交 Pull Request 前，请阅读：
+提交Pull Request前，请先阅读以下两份说明。
 
 - [维护政策](./MAINTENANCE.md)
 - [贡献指南](./CONTRIBUTING.md)
 
 ## 项目历史
 
-newtype OS 最初 fork 自 [oh-my-opencode（现名 oh-my-openagent）](https://github.com/code-yeongyu/oh-my-openagent)，随后围绕内容生产工作流进行了长期定制，并逐步发展出整合版 CLI 和原生 Workstation。我们有意保留 Fork 关系和上游署名，以记录项目的开源谱系。
+newtype OS最初基于 [oh-my-opencode（现名oh-my-openagent）](https://github.com/code-yeongyu/oh-my-openagent)，随后围绕内容生产工作流进行了长期定制，并逐步发展出整合版CLI和原生Workstation。我们有意保留Fork关系和上游署名，以记录项目的开源谱系。
 
 ## 链接
 
 - **官网：**[os.newtype.pro](https://os.newtype.pro/)
-- **Workstation 版本：**[GitHub Releases](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
+- **Workstation版本：**[GitHub Releases](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
 - **YouTube：**[youtube.com/@huanyihe777](https://www.youtube.com/@huanyihe777)
 - **X：**[x.com/huangyihe](https://x.com/huangyihe)
 - **Substack：**[newtype.pro](https://newtype.pro/)
