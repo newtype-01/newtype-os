@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.31 and newtype CLI 0.1.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.32 and newtype CLI 0.1.1, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 ## Choose your version
 
@@ -54,15 +54,15 @@ The task and Wiki examples below work in both the Workstation terminal and the s
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.31 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.32 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.31 (Build 39) includes newtype CLI 0.1.0. Chief coordinates work by task. Open a Wiki result to read the surrounding lines or jump to the original source. Use `/runs` to check progress and `/doc history` to review edits.
+Version 0.3.32 (Build 40) includes newtype CLI 0.1.1. Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `7e32b1f62a8ffbf887756748f833f4abb955e19c66f42d509edffc4d0b1b9a9a`
+SHA-256: `a5b2b252d705114b0a3c4e548b1493c67050f3c6a8cc9b66876820cb9ab05ff3`
 
 Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. This preview updates manually. The built-in terminal needs no separate CLI installation.
 
@@ -73,7 +73,7 @@ Save your work and quit the old app. Open the DMG, drag `newtype Workstation` in
 Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
 
 ```bash
-npm install -g @newtype-os/cli@0.1.0
+npm install -g @newtype-os/cli@0.1.1
 nt --version
 nt
 ```
@@ -101,7 +101,7 @@ The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
 
 See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
 
-## Try CLI 0.1.0
+## Try CLI 0.1.1
 
 1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
 2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
