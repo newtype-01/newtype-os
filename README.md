@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.34 and newtype CLI 0.1.3, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.35 and newtype CLI 0.1.4, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
 
@@ -45,7 +45,7 @@ When research pauses, open `/runs` in the original conversation. Review usage an
 - **Ask for a reading.** Type `你看看` (“Take a look”), then paste your draft. Chief explains which passages to keep and what a change might cost. Ask for just the opening if that is all you want revised.
 - **Set the brief.** If you ask for a formal review and say “Keep the train ticket in the last scene,” the reviewer checks the current draft for that detail. A scene suggested by Chief remains optional. Chief explains significant editorial disagreements.
 - **Choose a version.** In the original conversation, type `我最终决定用这一版。` on the first line and paste the full final text below it. A unique match closes the task without changing files or publishing. Open `/runs` to check the chosen version separately or correct a match.
-- **Decide what carries over.** Creative learning is off by default. Use `/memory creative help` to explore project settings. Once you opt in, approve each suggested preference in `/memory review` before it can guide future drafts. Choose a scope for this project, this genre or your own work across projects.
+- **Decide what carries over.** Creative learning is off by default. Type or paste `/memory` by itself in an empty prompt and press Enter. Select **创作学习** (Creative learning), check the project and choose **确认开启** (Confirm). You can also review pending preferences and past decisions here. Turning learning off keeps your records. For command help, type `/memory creative help`. Once you opt in, approve each suggested preference in `/memory review` before it can guide future drafts. Choose a scope for this project, this genre or your own work across projects.
 
 ## Choose your version
 
@@ -63,15 +63,15 @@ The task and Wiki examples below work in both the Workstation terminal and the s
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.34 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.35 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.34 (Build 42) includes newtype CLI 0.1.3. Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
+Version 0.3.35 (Build 43) includes newtype CLI 0.1.4. Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `c60220c38019656cfb57a27ded0694116eaed63f164e94e65b78addeff568355`
+SHA-256: `702f6317fab5e87862ea903d770d10ba456043bed9adf717dd283429a61d1d0e`
 
 Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. Automatic updates are disabled in this preview. The built-in terminal needs no separate CLI installation.
 
@@ -82,7 +82,7 @@ Save your work and quit the old app. Open the DMG, drag `newtype Workstation` in
 Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
 
 ```bash
-npm install -g @newtype-os/cli@0.1.3
+npm install -g @newtype-os/cli@0.1.4
 nt --version
 nt
 ```
@@ -110,7 +110,7 @@ The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
 
 See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
 
-## Try CLI 0.1.3
+## Try CLI 0.1.4
 
 1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
 2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
