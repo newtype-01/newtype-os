@@ -36,9 +36,16 @@
 
 newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-在Workstation的0.3.33版和newtype CLI的0.1.2版中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
+在Workstation的0.3.34版和newtype CLI的0.1.3版中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 调研因预算暂停时，回到原会话打开`/runs`。你可以查看用量、确认新上限后继续，也可以在资料齐备时选择“用已有资料起草”。草稿会标明未经核验，原任务保持暂停。新建外部调研任务默认20万Token，已上报的缓存读取单独统计。旧任务保留原有上限，主会话仍可能产生费用。
+
+## 和Chief一起看稿
+
+- **先听判断。** 输入“你看看”，再贴上稿件。Chief会指出哪些地方值得保留、哪里可以改，说明理由。只想改第一段，就说“只顺一下开头”。
+- **说清要求。** 正式交付时，如果你要求“结尾必须保留那张车票”，独立审稿者就会核对这一版的结尾。Chief自己提议增加的场景仍是建议。有重要分歧时，Chief会说明取舍。
+- **选定一版。** 回到原会话，手动输入“我最终决定用这一版。”再换行贴出完整定稿。能唯一匹配时，系统会结束对应任务，不改文件、不发布。用`/runs`可以单独核查作者稿，也可以纠正关联。
+- **决定哪些经验能沿用。** 创作学习默认关闭。输入`/memory creative help`查看项目设置。开启后，候选经验需经你在`/memory review`确认才生效。你可以限定在本项目、同一体裁，或用于自己的跨项目创作。
 
 ## 选择适合你的版本
 
@@ -56,17 +63,17 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 
 原生Mac内容创作工作台，提供三栏写作界面、Markdown编辑与预览，以及独立浮窗中的newtype OS终端。
 
-[**下载newtype Workstation的0.3.33版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation的0.3.34版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 需要Apple Silicon（M1或更新芯片）和macOS 11.5或更高版本。
 
-0.3.33（Build41）内置newtype CLI的0.1.2版。在内置终端输入`/me`创建或关联《本命纸》。绑定后，主模型会收到核心资料。用`/memory review`审核记忆提议，用`/me update`提交个人偏好提案。主档不会被自动改写。
+0.3.34（Build42）内置newtype CLI的0.1.3版。在内置终端输入`/me`创建或关联《本命纸》。绑定后，主模型会收到核心资料。用`/memory review`审核记忆提议，用`/me update`提交个人偏好提案。主档不会被自动改写。
 
 > 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
-SHA-256：`144175cf24011cb7ed280a617b450696e4b03f372969fcbf5f3472c9bdcf0861`
+SHA-256：`c60220c38019656cfb57a27ded0694116eaed63f164e94e65b78addeff568355`
 
-保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版需手动更新，使用内置终端无需另装CLI。
+保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版已关闭自动更新，需手动安装，使用内置终端无需另装CLI。
 
 [查看Workstation历史版本](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
 
@@ -75,7 +82,7 @@ SHA-256：`144175cf24011cb7ed280a617b450696e4b03f372969fcbf5f3472c9bdcf0861`
 在终端里安装或升级独立版，进入你的项目目录后运行`nt`或`newtype`。
 
 ```bash
-npm install -g @newtype-os/cli@0.1.2
+npm install -g @newtype-os/cli@0.1.3
 nt --version
 nt
 ```
@@ -103,7 +110,7 @@ bun add @newtype-os/plugin
 
 配置与开发说明请查看[插件指南](./docs/plugin-guide.md)。提交大型插件功能之前，请先阅读[维护政策](./MAINTENANCE.md)。
 
-## 第一次使用CLI0.1.2
+## 第一次使用CLI0.1.3
 
 1. **先查原文。**已有Wiki时，试试`/wiki search 知识库`。从结果进入详情，查看前后各5行，再打开全文。按Ctrl+G回到引用行，按Esc逐级返回。新项目从`/wiki setup`开始。
 2. **再决定是否迁移。**首次检测到旧版双导航时，可以查看升级方案、暂时保留现状或了解新版。之后可用`/wiki migrate`重新预览。确认后才会写入。用`/wiki history`查看变更批次。
