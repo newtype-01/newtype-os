@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.35 and newtype CLI 0.1.4, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.35 and standalone newtype CLI 0.2.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
 
@@ -82,10 +82,12 @@ Save your work and quit the old app. Open the DMG, drag `newtype Workstation` in
 Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
 
 ```bash
-npm install -g @newtype-os/cli@0.1.4
+npm install -g @newtype-os/cli@0.2.0
 nt --version
 nt
 ```
+
+Starting with the standalone CLI 0.2.0, each interactive launch checks for updates. Even a patch requires your approval. The dialog shows both versions and the release notes. Choose **立即更新** (Update now), **稍后提醒** (Remind me on the next launch, the default) or **跳过此版本** (Skip this version). Restart the CLI after installing. Workstation updates separately.
 
 Global configuration lives in `~/.config/newtype/` and project data in `.newtype/`. Installing the standalone CLI leaves the copy bundled with Workstation unchanged.
 
@@ -110,7 +112,7 @@ The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
 
 See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
 
-## Try CLI 0.1.4
+## Try CLI 0.2.0
 
 1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
 2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
