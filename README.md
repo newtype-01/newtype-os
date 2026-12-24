@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.35 and standalone newtype CLI 0.2.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.36 and standalone newtype CLI 0.2.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
 
@@ -63,15 +63,17 @@ The task and Wiki examples below work in both the Workstation terminal and the s
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.35 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.36 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.35 (Build 43) includes newtype CLI 0.1.4. Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
+Version 0.3.36 (Build 44) includes newtype CLI 0.1.4. In standard writing mode, the first line now starts 73 points lower. Line spacing, side margins and typewriter mode are unchanged.
+
+Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `702f6317fab5e87862ea903d770d10ba456043bed9adf717dd283429a61d1d0e`
+SHA-256: `9d29bc345aa48b65f9abd92cac3a916261427bf4f460b538744904186f4d8f02`
 
 Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. Automatic updates are disabled in this preview. The built-in terminal needs no separate CLI installation.
 
