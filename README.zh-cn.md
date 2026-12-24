@@ -36,7 +36,7 @@
 
 newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-在Workstation的0.3.36版和独立命令行版0.2.0中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
+在Workstation的0.3.37版和独立命令行版0.2.0中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 调研因预算暂停时，回到原会话打开`/runs`。你可以查看用量、确认新上限后继续，也可以在资料齐备时选择“用已有资料起草”。草稿会标明未经核验，原任务保持暂停。新建外部调研任务默认20万Token，已上报的缓存读取单独统计。旧任务保留原有上限，主会话仍可能产生费用。
 
@@ -64,17 +64,17 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 
 原生Mac内容创作工作台，提供三栏写作界面、Markdown编辑与预览，以及独立浮窗中的newtype OS终端。
 
-[**下载newtype Workstation的0.3.36版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation的0.3.37版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 需要Apple Silicon（M1或更新芯片）和macOS 11.5或更高版本。
 
-0.3.36（Build44）内置newtype CLI的0.1.4版。普通写作模式下，第三栏正文首行下移73pt。行距、左右边距和打字机模式保持不变。
+0.3.37（Build45）内置newtype CLI的0.1.4版。正文和预览默认使用17pt系统字体，侧栏和文稿列表默认使用13pt系统字体。空行与正文等高，自动标题与摘要连续显示。
 
 在内置终端输入`/me`创建或关联《本命纸》。绑定后，主模型会收到核心资料。用`/memory review`审核记忆提议，用`/me update`提交个人偏好提案。主档不会被自动改写。
 
 > 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
-SHA-256：`9d29bc345aa48b65f9abd92cac3a916261427bf4f460b538744904186f4d8f02`
+SHA-256：`11e208ecbc3dcee941b1bbd6b677c8a03eff1ef45bff9037ef9237adff88ab8f`
 
 保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版已关闭自动更新，需手动安装，使用内置终端无需另装CLI。
 
