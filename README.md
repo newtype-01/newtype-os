@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.38 and standalone newtype CLI 0.2.0, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.39 and standalone newtype CLI 0.2.1, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
 
@@ -63,17 +63,17 @@ The task and Wiki examples below work in both the Workstation terminal and the s
 
 A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
 
-[**Download newtype Workstation 0.3.38 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.39 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
 
-Version 0.3.38 (Build 46) includes newtype CLI 0.1.4. The editor keeps the same left margin and line width when you switch between short and long documents, even as the scrollbar appears or disappears.
+Version 0.3.39 (Build 50) includes newtype CLI 0.2.1. Sign in to newtype.pro to search the member library for articles, courses and Q&A. You can confirm the keywords before each search. Local writing works without signing in.
 
 Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-SHA-256: `d7680f12b4254e6c9a2408cfa905bfcc9f460cb623a0df81c8fb316215056738`
+SHA-256: `218cb92595bd1cf8b8d5e61b6b1d3e764d5c75722d93ad6cfa837f438c15697c`
 
 Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. Automatic updates are disabled in this preview. The built-in terminal needs no separate CLI installation.
 
@@ -84,7 +84,7 @@ Save your work and quit the old app. Open the DMG, drag `newtype Workstation` in
 Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
 
 ```bash
-npm install -g @newtype-os/cli@0.2.0
+npm install -g @newtype-os/cli@0.2.1
 nt --version
 nt
 ```
@@ -114,7 +114,7 @@ The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
 
 See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
 
-## Try CLI 0.2.0
+## Try CLI 0.2.1
 
 1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
 2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
