@@ -36,7 +36,7 @@
 
 newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-在Workstation的0.3.39版和独立命令行版0.2.1中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
+在Workstation的0.3.40版和独立命令行版0.2.2中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 调研因预算暂停时，回到原会话打开`/runs`。你可以查看用量、确认新上限后继续，也可以在资料齐备时选择“用已有资料起草”。草稿会标明未经核验，原任务保持暂停。新建外部调研任务默认20万Token，已上报的缓存读取单独统计。旧任务保留原有上限，主会话仍可能产生费用。
 
@@ -64,17 +64,19 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 
 原生Mac内容创作工作台，提供三栏写作界面、Markdown编辑与预览，以及独立浮窗中的newtype OS终端。
 
-[**下载newtype Workstation的0.3.39版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation的0.3.40版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 需要Apple Silicon（M1或更新芯片）和macOS 11.5或更高版本。
 
-0.3.39（Build50）内置newtype CLI的0.2.1版。在左下角点击“会员登录”，验证会员资格后即可让AI查询文章、课程和问答，并附上原文出处。检索前可确认关键词。不登录也能正常写作。
+0.3.40（Build51）内置newtype CLI的0.2.2版。从`AI OS`或`03 - OUTPUT`打开工作台，都可以告诉Chief“更新Wiki”。两个入口共用同一份Wiki和撤销历史。Chief只读核对根目录的`KNOWLEDGE.md`，扫描Note、Newsletter和Video Script，排除Books & Guides。确认预览后才写入，原稿保持只读。
+
+在左下角点击“会员登录”，验证会员资格后即可让AI查询文章、课程和问答，并附上原文出处。检索前可确认关键词。不登录也能正常写作。
 
 在内置终端输入`/me`创建或关联《本命纸》。绑定后，主模型会收到核心资料。用`/memory review`审核记忆提议，用`/me update`提交个人偏好提案。主档不会被自动改写。
 
 > 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
-SHA-256：`218cb92595bd1cf8b8d5e61b6b1d3e764d5c75722d93ad6cfa837f438c15697c`
+SHA-256：`787d0cc27b9b6c02c01cdc660fea795315189e10ca82c0cecff3ec50860553a1`
 
 保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版已关闭自动更新，需手动安装，使用内置终端无需另装CLI。
 
@@ -85,7 +87,7 @@ SHA-256：`218cb92595bd1cf8b8d5e61b6b1d3e764d5c75722d93ad6cfa837f438c15697c`
 在终端里安装或升级独立版，进入你的项目目录后运行`nt`或`newtype`。
 
 ```bash
-npm install -g @newtype-os/cli@0.2.1
+npm install -g @newtype-os/cli@0.2.2
 nt --version
 nt
 ```
@@ -115,7 +117,7 @@ bun add @newtype-os/plugin
 
 配置与开发说明请查看[插件指南](./docs/plugin-guide.md)。提交大型插件功能之前，请先阅读[维护政策](./MAINTENANCE.md)。
 
-## 第一次使用CLI0.2.1
+## 第一次使用CLI0.2.2
 
 1. **先查原文。**已有Wiki时，试试`/wiki search 知识库`。从结果进入详情，查看前后各5行，再打开全文。按Ctrl+G回到引用行，按Esc逐级返回。新项目从`/wiki setup`开始。
 2. **再决定是否迁移。**首次检测到旧版双导航时，可以查看升级方案、暂时保留现状或了解新版。之后可用`/wiki migrate`重新预览。确认后才会写入。用`/wiki history`查看变更批次。
