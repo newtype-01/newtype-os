@@ -36,7 +36,7 @@
 
 newtype OS帮你从自己的资料出发，完成调研、写作和核查。比如准备一篇年度回顾，你可以先让Chief找出两篇观点不同的旧文章，打开引用核对上下文，再决定要不要写成稿子。
 
-在Workstation的0.3.61版和独立命令行版0.2.2中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
+在Workstation的0.3.62版和独立命令行版0.2.2中，默认只需要和Chief对话。简单的修改直接处理，复杂的工作按任务拆分，在授权和预算范围内调度。默认优先考虑质量，再兼顾速度和成本。
 
 调研因预算暂停时，回到原会话打开`/runs`。你可以查看用量、确认新上限后继续，也可以在资料齐备时选择“用已有资料起草”。草稿会标明未经核验，原任务保持暂停。新建外部调研任务默认20万Token，已上报的缓存读取单独统计。旧任务保留原有上限，主会话仍可能产生费用。
 
@@ -64,11 +64,13 @@ newtype OS帮你从自己的资料出发，完成调研、写作和核查。比�
 
 Workstation提供原生Mac三栏写作界面和Markdown编辑与预览。AI浮窗和阅读器可同时打开。如果Chief的回答引用了阅读器收录的文章或笔记，点击来源就能核对原文。
 
-[**下载newtype Workstation的0.3.61版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**下载newtype Workstation的0.3.62版（Apple Silicon版）**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 需要Apple Silicon（M1或更新芯片）和macOS13或更高版本。
 
-0.3.61预览版（Build75，2026-12-27）内置newtype CLI的0.2.3-workstation.1版。从`AI OS`或`03 - OUTPUT`打开工作台，都可以告诉Chief“更新Wiki”。两个入口共用同一份Wiki和撤销历史。Chief只读核对根目录的`KNOWLEDGE.md`，扫描Note、Newsletter和Video Script，排除Books & Guides。确认预览后才写入，原稿保持只读。
+0.3.62预览版（Build76，2026-12-27）内置newtype CLI的0.2.3-workstation.1版。本次仅更新Mac应用图标，功能保持不变。
+
+从`AI OS`或`03 - OUTPUT`打开工作台，都可以告诉Chief“更新Wiki”。两个入口共用同一份Wiki和撤销历史。Chief只读核对根目录的`KNOWLEDGE.md`，扫描Note、Newsletter和Video Script，排除Books & Guides。确认预览后才写入，原稿保持只读。
 
 本地写作无需登录。点击左下角“会员登录”并通过验证后，可在AI浮窗的“方法”中选择`newtype-thinking`，用黄益贺的思考框架分析问题。
 
@@ -78,7 +80,7 @@ Workstation提供原生Mac三栏写作界面和Markdown编辑与预览。AI浮�
 
 > 这是经过临时签名、尚未通过Apple公证的版本。首次尝试启动后，可能需要进入“系统设置 → 隐私与安全性”，点击“仍要打开”。请只从本GitHub仓库下载，并核对Release中发布的SHA-256。
 
-DMG大小为71,802,935字节，SHA-256为`aa6924436aa7c9cd8cd3fc7b1f10a792e490902feb73be4d6f3cf8ce650b26b7`
+DMG大小为71,125,773字节，SHA-256为`a19b106d6e7e05a2a77f7b6a3fc7f03c884845a6a6c33a6aa5a0a9cab72a3def`
 
 保存文档并退出旧版。打开DMG，将`newtype Workstation`拖入“应用程序”文件夹，按提示替换。预览版已关闭自动更新，需手动安装，无需单独安装CLI。
 
