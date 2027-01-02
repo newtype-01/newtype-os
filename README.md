@@ -36,7 +36,7 @@ Created by [huangyihe](https://x.com/huangyihe).
 
 newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
 
-In Workstation 0.3.63 and standalone newtype CLI 0.2.2, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+In Workstation 0.3.67 and standalone newtype CLI 0.2.2, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
 
 When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
 
@@ -63,13 +63,15 @@ Ask Chief about tasks and the Wiki in Workstation’s AI chat or the standalone 
 
 Workstation combines a native Markdown editor, a floating AI chat with Chief and a reader for newtype articles and notes. Open cited articles and notes in the reader alongside your conversation.
 
-[**Download newtype Workstation 0.3.63 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+[**Download newtype Workstation 0.3.67 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
 
 This preview requires Apple Silicon (M1 or later) and macOS 13 or later.
 
-Version 0.3.63 (Build 77, 2026-12-28) bundles newtype CLI 0.2.3-workstation.1. The W badge moves slightly inward on the Mac app icon. All features are unchanged.
+Version 0.3.67 (Build 82, 2027-01-02) bundles newtype CLI 0.2.3-workstation.1.
 
-Open AI OS or its 03 - OUTPUT folder and ask Chief to update the Wiki. Both folders share the same Wiki and undo history. Chief reads KNOWLEDGE.md and checks Note, Newsletter and Video Script. Books & Guides stays out of the scan. Review the changes before saving. Your original drafts stay read-only.
+- **Set up a project.** Enter `/init` in the AI panel. Preview a local guide or ask your selected model to analyze excerpts from representative files. Check the passages behind each numbered finding. Confirm to save the guide in `AGENTS.md` alongside your existing instructions. Workstation stores the supporting quotes and paths separately in `.newtype/project-analysis/`.
+- **Choose a method.** Leave `auto` on or select `think`, `research` or `write`. Type `/` for common actions and keep typing to find more commands.
+- **Explore the project Wiki.** Use `/wiki` to search locally, read tables and follow links between pages. Review changes before updating the Wiki.
 
 Write locally without signing in. Members can sign in and choose `newtype-thinking` from the Methods menu to apply Huang Yihe’s thinking frameworks.
 
@@ -79,7 +81,7 @@ In Workstation, /memory shows saved and pending entries in a read-only view. In 
 
 > This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
 
-DMG · 71,126,242 bytes · SHA-256 `e5ebe6cac20b2796b801b0a065f82e328948bef44009af1edabb71a3a99d4b1c`
+DMG · 71,472,631 bytes · SHA-256 `14a3792f1c1fc3f3a680eb98fd9e651d1bada7f8ee191e15a188b22744db87bd`
 
 Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. Automatic updates are disabled in this preview. Workstation needs no separate CLI installation.
 
